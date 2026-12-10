@@ -1,0 +1,15 @@
+# Variables de entorno (credenciales reales)
+.env
+
+# Entorno virtual
+.venv/
+venv/
+
+# Caché de Python
+__pycache__/
+*.pyc
+
+# Empaquetado (.exe opcional con PyInstaller)
+build/
+dist/
+*.spec
